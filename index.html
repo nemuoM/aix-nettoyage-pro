@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aix Nettoyage Pro — Pressing & Nettoyage à sec Aix</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;color:#1f2937;background:#fff;line-height:1.6}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 40px;max-width:1100px;margin:0 auto;border-bottom:1px solid #f3f4f6}
+.nav a{color:#4b5563;text-decoration:none;margin-left:24px;font-size:14px;font-weight:500}
+.nav .logo{font-weight:700;font-size:17px;color:#059669}
+.hero{background:#f0fdf4;padding:80px 24px;text-align:center}
+.hero h1{font-size:clamp(32px,4.5vw,48px);font-weight:700;color:#064e3b;margin-bottom:12px;letter-spacing:-1px}
+.hero p{color:#065f46;font-size:16px;margin-bottom:24px}
+.hero .btn{display:inline-block;padding:12px 32px;background:#059669;color:#fff;text-decoration:none;border-radius:6px;font-weight:500;font-size:14px}
+.hero .btn:hover{background:#047857}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:1000px;margin:0 auto;padding:60px 24px}
+.feature{text-align:center;padding:24px}
+.feature h3{font-size:15px;font-weight:600;margin-bottom:6px;color:#111}
+.feature p{font-size:13px;color:#666}
+.pricing{max-width:900px;margin:0 auto;padding:60px 24px}
+.pricing h2{text-align:center;font-size:28px;font-weight:700;margin-bottom:8px}
+.pricing .sub{text-align:center;color:#666;font-size:15px;margin-bottom:40px}
+.table-wrap{border:1px solid #e5e7eb;border-radius:10px;overflow:hidden}
+.table{width:100%;border-collapse:collapse}
+.table th{background:#f9fafb;padding:14px 20px;text-align:left;font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.5px;font-weight:600;border-bottom:1px solid #e5e7eb}
+.table td{padding:14px 20px;border-bottom:1px solid #f3f4f6;font-size:14px}
+.table tr:last-child td{border-bottom:none}
+.table td.price{color:#059669;font-weight:600}
+.table tr:hover{background:#f9fafb}
+.guarantee{background:#f0fdf4;padding:60px 24px;text-align:center;margin-top:40px}
+.guarantee h2{font-size:22px;font-weight:600;color:#064e3b;margin-bottom:12px}
+.guarantee p{color:#065f46;font-size:15px}
+.footer{text-align:center;padding:40px 24px;color:#9ca3af;font-size:13px;border-top:1px solid #f3f4f6}
+@media(max-width:800px){.features{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nav{padding:14px 20px}.features{grid-template-columns:1fr}.table th,.table td{padding:10px 14px;font-size:13px}}
+</style></head>
+<body>
+<nav class="nav"><div class="logo">Aix Nettoyage Pro</div><div><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a></div></nav>
+<section class="hero"><h1>Vos vêtements méritent le meilleur.</h1><p>Pressing, nettoyage à sec, retouche. Qualité pro au cœur d'Aix depuis 2012.</p><a href="#tarifs" class="btn">Voir les tarifs</a></section>
+<section class="features" id="services">
+<div class="feature"><h3>Produits écologiques</h3><p>Solvants certifiés, respectueux de votre peau</p></div>
+<div class="feature"><h3>Garantie satisfaction</h3><p>Reprise gratuite si résultat non satisfaisant</p></div>
+<div class="feature"><h3>Délai express</h3><p>Service 24h disponible sur simple demande</p></div>
+<div class="feature"><h3>Livraison possible</h3><p>Récupération et livraison sur Aix centre</p></div>
+</section>
+<section class="pricing" id="tarifs"><h2>Tarifs</h2><p class="sub">Des prix clairs, sans surprise.</p>
+<div class="table-wrap">
+<table class="table">
+<tr><th>Article</th><th>Service</th><th class="price">Prix</th></tr>
+<tr><td>Chemise</td><td>Nettoyage + repassage</td><td class="price">3,50 €</td></tr>
+<tr><td>Costume 2 pièces</td><td>Veste + pantalon</td><td class="price">18,90 €</td></tr>
+<tr><td>Robe courte</td><td>Nettoyage à sec standard</td><td class="price">14,50 €</td></tr>
+<tr><td>Robe longue / de soirée</td><td>Nettoyage à sec</td><td class="price">22,00 €</td></tr>
+<tr><td>Manteau / Trench</td><td>Nettoyage + imperméabilisation</td><td class="price">19,50 €</td></tr>
+<tr><td>Duvet / Couette</td><td>Nettoyage grand volume</td><td class="price">24,00 €</td></tr>
+<tr><td>Rideaux (au mètre)</td><td>Nettoyage + pliage</td><td class="price">8,50 €</td></tr>
+<tr><td>Ourlet pantalon</td><td>Retouche sur mesure</td><td class="price">9,00 €</td></tr>
+</table>
+</div>
+</section>
+<section class="guarantee"><h2>Notre engagement</h2><p>Produits écologiques, garantie satisfaction, délai express. Depuis 2012, nous traitons chaque vêtement comme s'il était à nous.</p></section>
+<div class="footer">Aix Nettoyage Pro — 22 Rue Bruyes, 13100 Aix-en-Provence — 04 42 63 15 78 — Lun–Ven : 8h–12h / 14h–19h — Sam : 9h–12h</div>
+</body></html>
